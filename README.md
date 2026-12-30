@@ -126,7 +126,57 @@ Johor Bahru, Malaysia
 <td width="50%">
 
 ### 01. ♡ [Project Name](#)
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 130" width="800" height="130" role="img" aria-label="Flying croissants">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF5EE" />
+      <stop offset="50%" stop-color="#F8D7DA" />
+      <stop offset="100%" stop-color="#F5E6D3" />
+    </linearGradient>
 
+    <g id="croissant">
+      
+      <path d="M-24,4 C-22,-10 -8,-14 0,-6 C8,-14 22,-10 24,4 C20,12 11,11 6,6 C2,10 -2,10 -6,6 C-11,11 -20,12 -24,4 Z" fill="#D49A5A" stroke="#995566" stroke-width="1.6" stroke-linejoin="round" />
+      
+      <path d="M-13,-7 C-11,0 -11,5 -13,9 M-5,-8 C-4,0 -4,5 -5,8 M5,-8 C4,0 4,5 5,8 M13,-7 C11,0 11,5 13,9" fill="none" stroke="#8C5230" stroke-width="1.4" stroke-linecap="round" />
+      
+      <path d="M-38,-2 Q-30,-2 -26,1 M-44,6 Q-34,6 -28,5" fill="none" stroke="#B76E79" stroke-width="1.5" stroke-linecap="round" opacity="0.55" />
+    </g>
+
+    <path id="flight-path-1" d="M -60 95 C 160 20, 340 115, 540 42 S 760 75, 870 35" />
+    <path id="flight-path-2" d="M -90 45 C 180 105, 410 18, 630 88 S 790 30, 900 85" />
+  </defs>
+
+  <rect width="800" height="130" rx="14" fill="url(#bg)" />
+
+  <text x="400" y="28" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="14" font-weight="700" fill="#995566" letter-spacing="2">
+    FEATURED PROJECTS IN FLIGHT
+  </text>
+
+  
+  <g>
+    <animateMotion dur="7s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#flight-path-1" />
+    </animateMotion>
+    <use href="#croissant" transform="scale(1.05)" />
+  </g>
+
+  
+  <g>
+    <animateMotion dur="9s" begin="-3s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#flight-path-2" />
+    </animateMotion>
+    <use href="#croissant" transform="scale(0.82)" />
+  </g>
+
+  
+  <g>
+    <animateMotion dur="11s" begin="-6s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#flight-path-1" />
+    </animateMotion>
+    <use href="#croissant" transform="scale(0.68)" />
+  </g>
+</svg>
 <img src="https://img.shields.io/badge/STATUS-COMING_SOON-F8D7DA?style=flat-square"/>
 
 **Description:**  
