@@ -57,7 +57,8 @@ That’s where my strengths in prioritizing tasks, making decisions and writing 
 
 ## Achievements
 
-- **Programming milestone** — Learned the fundamentals of C++.
+
+## 𐙚 ⋆˚｡⋆ Achievements & Learning Milestones * — Learned the fundamentals of C++.
 
 <!-- Add a verified achievement here.
 - **[Award, certificate or project milestone]** — [Organization or context], [Year] · [Evidence](URL)
@@ -75,6 +76,24 @@ That’s where my strengths in prioritizing tasks, making decisions and writing 
   <a href="https://github.com/theabnny">Contribution calendar</a> ·
   <a href="https://github.com/theabnny?tab=repositories">Public repositories</a>
 </p>
+### ✧ Contribution Calendar
+
+<div align="center">
+
+<img src="https://gh-heat.anishroy.com/api/theabnny/svg?darkMode=true&bg=0D0D0D&colors=252025,743D52,A85D78,E49AB3,FFD1DC" width="100%" alt="Pink Contribution Calendar"/>
+
+<br/>
+
+<sub>♡ Every little contribution counts ♡</sub>
+
+</div>
+### ✧ Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=theabnny&bg_color=0D0D0D&color=FFD1DC&line=E49AB3&point=FFFFFF&area=true&area_color=A85D78&hide_border=true&custom_title=My%20Contribution%20Journey" width="100%" alt="Contribution Activity"/>
+
+</div>
 
 ## Contact
 
