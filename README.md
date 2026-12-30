@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- PROFILE BANNER -->
-<img src="(https://media.licdn.com/dms/image/v2/D5603AQFs5SEaldzyOQ/profile-displayphoto-scale_400_400/B56aFdE5KTIcAg-/0/1792562927046?e=1800489600&v=beta&t=kK8Mx9Sf1Vpqj45Q-3WgatYhnCMvOFs9-MmjXzsvE0w)" width="170" alt="Siti Nurfatihah" />
+<img src="(https://media.licdn.com/dms/image/v2/D5603AQFs5SEaldzyOQ/profile-displayphoto-scale_400_400/B56aFdE5KTIcAg-/0/1792562927046?e=1800489600&v=beta&t=kK8Mx9Sf1Vpqj45Q-3WgatYhnCMvOFs9-MmjXzsvE0w)" width="170" alt=" " />
 
 # Hi, my name is
 # SITI NURFATIHAH BINTI
@@ -36,7 +36,7 @@
 
 Hello! I'm **Siti Nurfatihah**, a Computer Science student at **Universiti Teknologi Malaysia (UTM)**, currently pursuing a Bachelor's degree in **Network and Security**.
 
-Based in Johor Bahru, Malaysia, I'm exploring the world of technology while developing my technical knowledge and problem-solving skills.
+a local in Johor Bahru, Malaysia, I'm exploring the world of technology while developing my technical knowledge and problem-solving skills.
 
 My career aspiration is to become a **Data Analyst**, where I hope to turn meaningful data into valuable insights.
 
@@ -126,57 +126,7 @@ Johor Bahru, Malaysia
 <td width="50%">
 
 ### 01. ♡ [Project Name](#)
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 130" width="800" height="130" role="img" aria-label="Flying croissants">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFF5EE" />
-      <stop offset="50%" stop-color="#F8D7DA" />
-      <stop offset="100%" stop-color="#F5E6D3" />
-    </linearGradient>
 
-    <g id="croissant">
-      
-      <path d="M-24,4 C-22,-10 -8,-14 0,-6 C8,-14 22,-10 24,4 C20,12 11,11 6,6 C2,10 -2,10 -6,6 C-11,11 -20,12 -24,4 Z" fill="#D49A5A" stroke="#995566" stroke-width="1.6" stroke-linejoin="round" />
-      
-      <path d="M-13,-7 C-11,0 -11,5 -13,9 M-5,-8 C-4,0 -4,5 -5,8 M5,-8 C4,0 4,5 5,8 M13,-7 C11,0 11,5 13,9" fill="none" stroke="#8C5230" stroke-width="1.4" stroke-linecap="round" />
-      
-      <path d="M-38,-2 Q-30,-2 -26,1 M-44,6 Q-34,6 -28,5" fill="none" stroke="#B76E79" stroke-width="1.5" stroke-linecap="round" opacity="0.55" />
-    </g>
-
-    <path id="flight-path-1" d="M -60 95 C 160 20, 340 115, 540 42 S 760 75, 870 35" />
-    <path id="flight-path-2" d="M -90 45 C 180 105, 410 18, 630 88 S 790 30, 900 85" />
-  </defs>
-
-  <rect width="800" height="130" rx="14" fill="url(#bg)" />
-
-  <text x="400" y="28" text-anchor="middle" font-family="Quicksand, Arial, sans-serif" font-size="14" font-weight="700" fill="#995566" letter-spacing="2">
-    FEATURED PROJECTS IN FLIGHT
-  </text>
-
-  
-  <g>
-    <animateMotion dur="7s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#flight-path-1" />
-    </animateMotion>
-    <use href="#croissant" transform="scale(1.05)" />
-  </g>
-
-  
-  <g>
-    <animateMotion dur="9s" begin="-3s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#flight-path-2" />
-    </animateMotion>
-    <use href="#croissant" transform="scale(0.82)" />
-  </g>
-
-  
-  <g>
-    <animateMotion dur="11s" begin="-6s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#flight-path-1" />
-    </animateMotion>
-    <use href="#croissant" transform="scale(0.68)" />
-  </g>
-</svg>
 <img src="https://img.shields.io/badge/STATUS-COMING_SOON-F8D7DA?style=flat-square"/>
 
 **Description:**  
@@ -242,9 +192,9 @@ This space is reserved for future academic projects, personal development and ne
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=FFF5EE&title_color=995566&icon_color=D88C9A&text_color=76565A&ring_color=D88C9A&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=theabnny&show_icons=true&hide_border=true&bg_color=FFF5EE&title_color=995566&icon_color=D88C9A&text_color=76565A&ring_color=D88C9A&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=FFF5EE&title_color=995566&text_color=76565A" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theabnny&layout=compact&hide_border=true&bg_color=FFF5EE&title_color=995566&text_color=76565A" />
 
 <br/><br/>
 
