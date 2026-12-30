@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- PROFILE BANNER -->
-<img src="YOUR_PROFILE_IMAGE_URL" width="170" alt="Siti Nurfatihah" />
+<img src="(https://media.licdn.com/dms/image/v2/D5603AQFs5SEaldzyOQ/profile-displayphoto-scale_400_400/B56aFdE5KTIcAg-/0/1792562927046?e=1800489600&v=beta&t=kK8Mx9Sf1Vpqj45Q-3WgatYhnCMvOFs9-MmjXzsvE0w)" width="170" alt="Siti Nurfatihah" />
 
 # Hi, my name is
 # SITI NURFATIHAH BINTI
@@ -200,13 +200,13 @@ This space is reserved for future academic projects, personal development and ne
 
 ### ✧ Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=FFF5EE&color=995566&line=D88C9A&point=B76E79&area=true&area_color=F8D7DA&hide_border=true&custom_title=My%20Contribution%20Journey" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=theabnny&bg_color=FFF5EE&color=995566&line=D88C9A&point=B76E79&area=true&area_color=F8D7DA&hide_border=true&custom_title=My%20Contribution%20Journey" width="100%"/>
 
 <br/>
 
 ### ✧ Contribution Calendar
 
-<img src="https://ghchart.rshah.org/D88C9A/YOUR_USERNAME" width="100%" alt="GitHub contribution calendar"/>
+<img src="https://ghchart.rshah.org/D88C9A/theabnny" width="100%" alt="GitHub contribution calendar"/>
 
 <br/>
 
@@ -234,7 +234,7 @@ This space is reserved for future academic projects, personal development and ne
 *To be updated as I continue my learning journey.*
 
 <!-- Add verified achievements below:
-- Certificate name | Organisation | Year
+- NALI 2026 TALK INTERVIEW | UTM | 2026  
 - Award name | Organisation | Year
 -->
 
