@@ -1,6 +1,6 @@
-<p align="center">
-  <a href="./intro.mp4"><img src="./intro.gif" width="100%" alt="Nurfatihah | C++ and teamwork. Open the eight-second introduction video."></a>
-</p>
+<div align="center">
+  <img src="./intro.gif" width="100%" alt="Animated Banner"/>
+</div>
 
 <p align="center"><a href="./intro.mp4">View introduction video · 8 seconds</a></p>
 
